@@ -3,8 +3,8 @@ import streamlit as st
 
 from askagent.service import AskAgentService
 
-st.set_page_config(page_title="AskAgent: Campus Assistant", page_icon="🎓", layout="wide")
-st.title("🎓 AskAgent: Campus Assistant")
+st.set_page_config(page_title="AskAgent: Campus Assistant", page_icon="", layout="wide")
+st.title("AskAgent: FAST-NU Campus Assistant")
 
 use_hyde = st.sidebar.toggle("HyDE retrieval (V3)", value=False,
                              help="Off = V2 AskAgent, On = V3 AskAgent + HyDE")
