@@ -1,0 +1,414 @@
+[
+  {
+    "question": "Which instructor earned a BS (CS) from NUCES, Chiniot-Faisalabad in 2025?",
+    "reference_answer": "Mr. Muzaffar Abbas",
+    "sources": [
+      "CFD Faculty.pdf"
+    ],
+    "needs_tool": false,
+    "answerable": true,
+    "expected_route": "docs",
+    "expected_tool": null,
+    "needs_review": true,
+    "id": 1
+  },
+  {
+    "question": "Which scholarship program is an initiative of the Punjab Higher Education Commission?",
+    "reference_answer": "Punjab Honhaar Scholarship Program",
+    "sources": [
+      "Financial Assistance and Scholarships.pdf"
+    ],
+    "needs_tool": false,
+    "answerable": true,
+    "expected_route": "docs",
+    "expected_tool": null,
+    "needs_review": true,
+    "id": 2
+  },
+  {
+    "question": "What are the three types of AI-enabled healthcare solutions mentioned in the passage?",
+    "reference_answer": "Remote monitoring, disease prediction, and smart diagnostics.",
+    "sources": [
+      "KHI Research Projects.pdf"
+    ],
+    "needs_tool": false,
+    "answerable": true,
+    "expected_route": "docs",
+    "expected_tool": null,
+    "needs_review": true,
+    "id": 3
+  },
+  {
+    "question": "Who is the Assistant Professor and Incharge (CY) at NUCES?",
+    "reference_answer": "Dr. Aqsa Aslam",
+    "sources": [
+      "KHI Faculty.pdf"
+    ],
+    "needs_tool": false,
+    "answerable": true,
+    "expected_route": "docs",
+    "expected_tool": null,
+    "needs_review": true,
+    "id": 4
+  },
+  {
+    "question": "What clothing items are prohibited for students according to the dress code?",
+    "reference_answer": "Shorts, sleeveless shirts, short-length shirts for females, excessive makeup, and jewelry.",
+    "sources": [
+      "Code of Conduct.pdf"
+    ],
+    "needs_tool": false,
+    "answerable": true,
+    "expected_route": "docs",
+    "expected_tool": null,
+    "needs_review": true,
+    "id": 5
+  },
+  {
+    "question": "What happens to a current student who qualifies for admission on merit at another campus?",
+    "reference_answer": "They are admitted as a new student.",
+    "sources": [
+      "Academic Rules and Regulations.pdf"
+    ],
+    "needs_tool": false,
+    "answerable": true,
+    "expected_route": "docs",
+    "expected_tool": null,
+    "needs_review": true,
+    "id": 6
+  },
+  {
+    "question": "How many core courses are listed in the Core Courses section?",
+    "reference_answer": "There are 11 core courses listed.",
+    "sources": [
+      "Engineering Programs.pdf"
+    ],
+    "needs_tool": false,
+    "answerable": true,
+    "expected_route": "docs",
+    "expected_tool": null,
+    "needs_review": true,
+    "id": 7
+  },
+  {
+    "question": "Which lecturer has an MS (AI) from NUCES, Islamabad?",
+    "reference_answer": "Mr. Shahzeb Khan",
+    "sources": [
+      "PWR Faculty.pdf"
+    ],
+    "needs_tool": false,
+    "answerable": true,
+    "expected_route": "docs",
+    "expected_tool": null,
+    "needs_review": true,
+    "id": 8
+  },
+  {
+    "question": "Which city provides a limited transport facility to pick and drop students from selected points in the city to the campus?",
+    "reference_answer": "Lahore",
+    "sources": [
+      "Transport and Hostel Facilities.pdf"
+    ],
+    "needs_tool": false,
+    "answerable": true,
+    "expected_route": "docs",
+    "expected_tool": null,
+    "needs_review": true,
+    "id": 9
+  },
+  {
+    "question": "Which organization's policies does IQAE at NUCES-FAST ensure are implemented?",
+    "reference_answer": "Higher Education Commission (HEC).",
+    "sources": [
+      "IQAE.pdf"
+    ],
+    "needs_tool": false,
+    "answerable": true,
+    "expected_route": "docs",
+    "expected_tool": null,
+    "needs_review": true,
+    "id": 10
+  },
+  {
+    "question": "Who is the head of MInG?",
+    "reference_answer": "Dr. Kashif Zafar",
+    "sources": [
+      "LHR Research Projects.pdf"
+    ],
+    "needs_tool": false,
+    "answerable": true,
+    "expected_route": "docs",
+    "expected_tool": null,
+    "needs_review": true,
+    "id": 11
+  },
+  {
+    "question": "Which Master of Science programs have check marks in all five columns?",
+    "reference_answer": "Master of Science (Computer Science), Master of Science (Data Science), and Master of Science (Electrical Engineering).",
+    "sources": [
+      "Programs Offered and Campuses.pdf"
+    ],
+    "needs_tool": false,
+    "answerable": true,
+    "expected_route": "docs",
+    "expected_tool": null,
+    "needs_review": true,
+    "id": 12
+  },
+  {
+    "question": "What does the university promise regarding education for students of different backgrounds?",
+    "reference_answer": "To impart quality education to students, irrespective of their financial background ethnicity, gender or religion to create an inclusive society.",
+    "sources": [
+      "MS_HandBook_2026.pdf"
+    ],
+    "needs_tool": false,
+    "answerable": true,
+    "expected_route": "docs",
+    "expected_tool": null,
+    "needs_review": true,
+    "id": 13
+  },
+  {
+    "question": "What certificate must foreign nationals submit at the time of admission?",
+    "reference_answer": "A No Objection Certificate (NOC) from the Ministry of Education, Government of Pakistan.",
+    "sources": [
+      "Admission Information.pdf"
+    ],
+    "needs_tool": false,
+    "answerable": true,
+    "expected_route": "docs",
+    "expected_tool": null,
+    "needs_review": true,
+    "id": 14
+  },
+  {
+    "question": "What is the PhD degree and year of Dr. Sara Khan?",
+    "reference_answer": "PhD (Ling), UMT, Lahore (2022)",
+    "sources": [
+      "LHR Faculty.pdf"
+    ],
+    "needs_tool": false,
+    "answerable": true,
+    "expected_route": "docs",
+    "expected_tool": null,
+    "needs_review": true,
+    "id": 15
+  },
+  {
+    "question": "What is the funding amount allocated to Najran University for the project?",
+    "reference_answer": "50,000 SAR",
+    "sources": [
+      "CFD Research Projects.pdf"
+    ],
+    "needs_tool": false,
+    "answerable": true,
+    "expected_route": "docs",
+    "expected_tool": null,
+    "needs_review": true,
+    "id": 16
+  },
+  {
+    "question": "What is the minimum GPA a student must achieve in the Zero Semester?",
+    "reference_answer": "3.00 out of 4.00",
+    "sources": [
+      "PhD Programs.pdf"
+    ],
+    "needs_tool": false,
+    "answerable": true,
+    "expected_route": "docs",
+    "expected_tool": null,
+    "needs_review": true,
+    "id": 17
+  },
+  {
+    "question": "What are the minimum requirements for a student to register in 'Thesis-I/Project-I'?",
+    "reference_answer": "Earned at least 15 credits; passed the 'Research Methodology' course; CGPA equal to or more than 2.50.",
+    "sources": [
+      "Computing Programs.pdf"
+    ],
+    "needs_tool": false,
+    "answerable": true,
+    "expected_route": "docs",
+    "expected_tool": null,
+    "needs_review": true,
+    "id": 18
+  },
+  {
+    "question": "I got C+ in a 3-credit course, A- in a 4-credit course, A- in a 3-credit course, C in a 3-credit course. What is my semester GPA?",
+    "reference_answer": "2.98",
+    "sources": [],
+    "needs_tool": true,
+    "answerable": true,
+    "expected_route": "tool",
+    "expected_tool": {
+      "name": "gpa_calculator",
+      "result": {
+        "semester_gpa": 2.98
+      }
+    },
+    "needs_review": true,
+    "id": 19
+  },
+    {
+    "question": "I got C+ in a 3-credit course, A- in a 4-credit course, A- in a 3-credit course, C in a 3-credit course. What is my semester GPA?",
+    "reference_answer": "2.98",
+    "sources": [],
+    "needs_tool": true,
+    "answerable": true,
+    "expected_route": "tool",
+    "expected_tool": {
+      "name": "gpa_calculator",
+      "result": {
+        "semester_gpa": 2.98
+      }
+    },
+    "needs_review": true,
+    "id": 30
+  },
+  {
+    "question": "I got B in a 3-credit course, A in a 3-credit course, B- in a 3-credit course, A in a 3-credit course, B- in a 3-credit course. What is my semester GPA?",
+    "reference_answer": "3.27",
+    "sources": [],
+    "needs_tool": true,
+    "answerable": true,
+    "expected_route": "tool",
+    "expected_tool": {
+      "name": "gpa_calculator",
+      "result": {
+        "semester_gpa": 3.27
+      }
+    },
+    "needs_review": true,
+    "id": 20
+  },
+  {
+    "question": "I got A in a 4-credit course, B+ in a 4-credit course, A- in a 4-credit course, B- in a 4-credit course, B+ in a 3-credit course. What is my semester GPA?",
+    "reference_answer": "3.4",
+    "sources": [],
+    "needs_tool": true,
+    "answerable": true,
+    "expected_route": "tool",
+    "expected_tool": {
+      "name": "gpa_calculator",
+      "result": {
+        "semester_gpa": 3.4
+      }
+    },
+    "needs_review": true,
+    "id": 21
+  },
+  {
+    "question": "I got B- in a 3-credit course, B+ in a 4-credit course, A- in a 3-credit course. What is my semester GPA?",
+    "reference_answer": "3.23",
+    "sources": [],
+    "needs_tool": true,
+    "answerable": true,
+    "expected_route": "tool",
+    "expected_tool": {
+      "name": "gpa_calculator",
+      "result": {
+        "semester_gpa": 3.23
+      }
+    },
+    "needs_review": true,
+    "id": 22
+  },
+  {
+    "question": "Who is Director of Lahore Campus?",
+    "reference_answer": "Dr Summaira Sarfraz",
+    "sources": [
+      "LHR Research Projects.pdf"
+    ],
+    "needs_tool": true,
+    "answerable": true,
+    "expected_route": "both",
+    "expected_tool": {
+      "name": "date_calculator",
+      "result": {
+        "within_deadline": true
+      }
+    },
+    "needs_review": true,
+    "id": 23
+  },
+  {
+    "question": "Do Lahore campus have hostels?'",
+    "reference_answer": "Yes",
+    "sources": [
+      "Transport and Hostel Facilities.pdf"
+    ],
+    "needs_tool": true,
+    "answerable": true,
+    "expected_route": "both",
+    "expected_tool": {
+      "name": "date_calculator",
+      "result": {
+        "within_deadline": true
+      }
+    },
+    "needs_review": true,
+    "id": 24
+  },
+  {
+    "question": "Can I still withdraw from a course on 15 March?",
+    "reference_answer": "Yes",
+    "sources": [
+      "Admission and Academic Schedules.pdf"
+    ],
+    "needs_tool": true,
+    "answerable": true,
+    "expected_route": "both",
+    "expected_tool": {
+      "name": "date_calculator",
+      "result": {
+        "within_deadline": true
+      }
+    },
+    "needs_review": true,
+    "id": 25
+  },
+  {
+    "question": "What is the best university in the world?",
+    "reference_answer": "Not answerable from the documents",
+    "sources": [],
+    "needs_tool": false,
+    "answerable": false,
+    "expected_route": "docs",
+    "expected_tool": null,
+    "needs_review": true,
+    "id": 26
+  },
+  {
+    "question": "How to get 4 CGPA?",
+    "reference_answer": "Not answerable from the documents",
+    "sources": [],
+    "needs_tool": false,
+    "answerable": false,
+    "expected_route": "docs",
+    "expected_tool": null,
+    "needs_review": true,
+    "id": 27
+  },
+  {
+    "question": "What is the capital of France?",
+    "reference_answer": "Not answerable from the documents",
+    "sources": [],
+    "needs_tool": false,
+    "answerable": false,
+    "expected_route": "out_of_scope",
+    "expected_tool": null,
+    "needs_review": true,
+    "id": 28
+  },
+  {
+    "question": "What is the largest mammal?",
+    "reference_answer": "Not answerable from the documents",
+    "sources": [],
+    "needs_tool": false,
+    "answerable": false,
+    "expected_route": "out_of_scope",
+    "expected_tool": null,
+    "needs_review": true,
+    "id": 29
+  }
+]
