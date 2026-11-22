@@ -310,7 +310,7 @@
     "id": 22
   },
   {
-    "question": "How far are final exams for Fall 2026 semester?",
+    "question": "How much time is left for final exams for Fall 2026 semester?",
     "reference_answer": "Less than a month",
     "sources": [
       "Admission and Academic Schedules.pdf"
@@ -328,7 +328,7 @@
     "id": 23
   },
   {
-    "question": "How long are final exams?'",
+    "question": "How many weeks will final exams last for Fall 2026 semester?",
     "reference_answer": "4 weeks",
     "sources": [
       "Admission and Academic Schedules.pdf"
