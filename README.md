@@ -1,6 +1,8 @@
 # AskAgent (Campus Assistant): RAG + LangGraph agents
 
+
 ```bash
+# use python 3.12.10
 python -m venv .venv && source .venv/bin/activate      # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 cp .env.example .env                                   # add GROQ_API_KEY (or switch provider)
@@ -20,5 +22,5 @@ python evaluate.py audit       # then fill human scores, then: python evaluate.p
 python evaluate.py failures
 
 python tests/smoke_test.py     # offline wiring test (no API key needed)
-uvicorn server:app --reload    # optional REST API for a frontend (pip install -r requirements-api.txt)
+streamlit run app.py    #for frontend
 ```

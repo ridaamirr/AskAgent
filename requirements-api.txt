@@ -1,3 +1,0 @@
-# only needed for the optional REST API (server.py)
-fastapi
-uvicorn

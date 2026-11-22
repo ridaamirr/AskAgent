@@ -12,3 +12,4 @@ pydantic
 python-dotenv
 numpy
 matplotlib
+streamlit
