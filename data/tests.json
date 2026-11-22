@@ -1,9 +1,9 @@
 [
   {
-    "question": "Which instructor earned a BS (CS) from NUCES, Chiniot-Faisalabad in 2025?",
-    "reference_answer": "Mr. Muzaffar Abbas",
+    "question": "Dean's List of Honors on what SGPA?",
+    "reference_answer": "3.50 to 3.99",
     "sources": [
-      "CFD Faculty.pdf"
+      "Academic Rules and Regulations.pdf"
     ],
     "needs_tool": false,
     "answerable": true,
@@ -26,10 +26,10 @@
     "id": 2
   },
   {
-    "question": "What are the three types of AI-enabled healthcare solutions mentioned in the passage?",
-    "reference_answer": "Remote monitoring, disease prediction, and smart diagnostics.",
+    "question": "Under what circumstances can a student freeze a semester?",
+    "reference_answer": "Iddat, Maternity/Delivery, Death in the immediate family member or Any other subject to acceptance on justified rationale",
     "sources": [
-      "KHI Research Projects.pdf"
+      "Academic Rules and Regulations.pdf"
     ],
     "needs_tool": false,
     "answerable": true,
@@ -39,10 +39,10 @@
     "id": 3
   },
   {
-    "question": "Who is the Assistant Professor and Incharge (CY) at NUCES?",
-    "reference_answer": "Dr. Aqsa Aslam",
+    "question": "When is the last day of classes for Fall 2026 semester?",
+    "reference_answer": "4th December 2026",
     "sources": [
-      "KHI Faculty.pdf"
+      "Admission and Academic Schedules.pdf"
     ],
     "needs_tool": false,
     "answerable": true,
@@ -78,10 +78,10 @@
     "id": 6
   },
   {
-    "question": "How many core courses are listed in the Core Courses section?",
-    "reference_answer": "There are 11 core courses listed.",
+    "question": "What is per credit hour fee?",
+    "reference_answer": "Rs. 12000",
     "sources": [
-      "Engineering Programs.pdf"
+      "Fee Information.pdf"
     ],
     "needs_tool": false,
     "answerable": true,
@@ -91,10 +91,10 @@
     "id": 7
   },
   {
-    "question": "Which lecturer has an MS (AI) from NUCES, Islamabad?",
-    "reference_answer": "Mr. Shahzeb Khan",
+    "question": "What is the course code for Generative AI ?",
+    "reference_answer": "AI4009",
     "sources": [
-      "PWR Faculty.pdf"
+      "Course Catalogue Computing.pdf"
     ],
     "needs_tool": false,
     "answerable": true,
@@ -143,7 +143,7 @@
     "id": 11
   },
   {
-    "question": "Which Master of Science programs have check marks in all five columns?",
+    "question": "Which Master of Science programs are offered at all campuses of the university?",
     "reference_answer": "Master of Science (Computer Science), Master of Science (Data Science), and Master of Science (Electrical Engineering).",
     "sources": [
       "Programs Offered and Campuses.pdf"
@@ -156,8 +156,8 @@
     "id": 12
   },
   {
-    "question": "What does the university promise regarding education for students of different backgrounds?",
-    "reference_answer": "To impart quality education to students, irrespective of their financial background ethnicity, gender or religion to create an inclusive society.",
+    "question": "What is the weightage of final defense for Thesis 1?",
+    "reference_answer": "70% of the total grade",
     "sources": [
       "MS_HandBook_2026.pdf"
     ],
@@ -169,7 +169,7 @@
     "id": 13
   },
   {
-    "question": "What certificate must foreign nationals submit at the time of admission?",
+    "question": "What are foreign nationals reuqied to submit at the time of admission?",
     "reference_answer": "A No Objection Certificate (NOC) from the Ministry of Education, Government of Pakistan.",
     "sources": [
       "Admission Information.pdf"
@@ -182,33 +182,29 @@
     "id": 14
   },
   {
-    "question": "What is the PhD degree and year of Dr. Sara Khan?",
-    "reference_answer": "PhD (Ling), UMT, Lahore (2022)",
-    "sources": [
-      "LHR Faculty.pdf"
-    ],
+    "question": "When is Eid ul Fitr in 2027?",
+    "reference_answer": "Not answerable from the documents",
+    "sources": [],
     "needs_tool": false,
-    "answerable": true,
-    "expected_route": "docs",
+    "answerable": false,
+    "expected_route": "out_of_scope",
     "expected_tool": null,
     "needs_review": true,
     "id": 15
   },
   {
-    "question": "What is the funding amount allocated to Najran University for the project?",
-    "reference_answer": "50,000 SAR",
-    "sources": [
-      "CFD Research Projects.pdf"
-    ],
+    "question": "What is the square of 5",
+    "reference_answer": "Not answerable from the documents",
+    "sources": [],
     "needs_tool": false,
-    "answerable": true,
-    "expected_route": "docs",
+    "answerable": false,
+    "expected_route": "out_of_scope",
     "expected_tool": null,
     "needs_review": true,
     "id": 16
   },
   {
-    "question": "What is the minimum GPA a student must achieve in the Zero Semester?",
+    "question": "What is the minimum GPA a student must achieve in the Zero Semester for PhD students?",
     "reference_answer": "3.00 out of 4.00",
     "sources": [
       "PhD Programs.pdf"
@@ -314,44 +310,8 @@
     "id": 22
   },
   {
-    "question": "Who is Director of Lahore Campus?",
-    "reference_answer": "Dr Summaira Sarfraz",
-    "sources": [
-      "LHR Research Projects.pdf"
-    ],
-    "needs_tool": true,
-    "answerable": true,
-    "expected_route": "both",
-    "expected_tool": {
-      "name": "date_calculator",
-      "result": {
-        "within_deadline": true
-      }
-    },
-    "needs_review": true,
-    "id": 23
-  },
-  {
-    "question": "Do Lahore campus have hostels?'",
-    "reference_answer": "Yes",
-    "sources": [
-      "Transport and Hostel Facilities.pdf"
-    ],
-    "needs_tool": true,
-    "answerable": true,
-    "expected_route": "both",
-    "expected_tool": {
-      "name": "date_calculator",
-      "result": {
-        "within_deadline": true
-      }
-    },
-    "needs_review": true,
-    "id": 24
-  },
-  {
-    "question": "Can I still withdraw from a course on 15 March?",
-    "reference_answer": "Yes",
+    "question": "How far are final exams for Fall 2026 semester?",
+    "reference_answer": "Less than a month",
     "sources": [
       "Admission and Academic Schedules.pdf"
     ],
@@ -361,7 +321,43 @@
     "expected_tool": {
       "name": "date_calculator",
       "result": {
-        "within_deadline": true
+        "days_between": true
+      }
+    },
+    "needs_review": true,
+    "id": 23
+  },
+  {
+    "question": "How long are final exams?'",
+    "reference_answer": "4 weeks",
+    "sources": [
+      "Admission and Academic Schedules.pdf"
+    ],
+    "needs_tool": true,
+    "answerable": true,
+    "expected_route": "both",
+    "expected_tool": {
+      "name": "date_calculator",
+      "result": {
+        "days_between": true
+      }
+    },
+    "needs_review": true,
+    "id": 24
+  },
+  {
+    "question": "Can I apply for admission right now?",
+    "reference_answer": "No",
+    "sources": [
+      "Admission and Academic Schedules.pdf"
+    ],
+    "needs_tool": true,
+    "answerable": true,
+    "expected_route": "both",
+    "expected_tool": {
+      "name": "date_calculator",
+      "result": {
+        "within_deadline": false
       }
     },
     "needs_review": true,
@@ -373,18 +369,18 @@
     "sources": [],
     "needs_tool": false,
     "answerable": false,
-    "expected_route": "docs",
+    "expected_route": "out_of_scope",
     "expected_tool": null,
     "needs_review": true,
     "id": 26
   },
   {
-    "question": "How to get 4 CGPA?",
+    "question": "Who is the Prime minister of Pakistan?",
     "reference_answer": "Not answerable from the documents",
     "sources": [],
     "needs_tool": false,
     "answerable": false,
-    "expected_route": "docs",
+    "expected_route": "out_of_scope",
     "expected_tool": null,
     "needs_review": true,
     "id": 27

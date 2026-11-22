@@ -79,12 +79,10 @@ def _trace(s: State, agent: str, detail: str) -> List[dict]:
 # Agents (nodes)
 # ----------------------------------------------------------------------------
 def router_node(s: State) -> State:
-    prompt = f"""You are the router of a university campus assistant (rules, policies, fees,
-academic calendar, courses). Classify the student's question:
-- "docs": answerable from university documents (policies, fees, calendar, course catalogue)
+    prompt = f"""You are the router of a university campus assistant (rules, policies, fees, academic calendar, courses). Classify the student's question:
+- "docs": answerable from university documents (policies, fees, calendar, faculty, course catalogue, research projects, code of conduct etc.) without any calculation
 - "tool": needs ONLY a calculation (GPA/CGPA from grades given in the question, or a date calculation with dates given in the question)
-- "both": needs a fact from the documents AND a calculation (e.g. "Can I still withdraw on 15 March?"
-  needs the withdrawal deadline from the calendar, then a date comparison)
+- "both": needs a fact from the documents AND a calculation (e.g. "Can I still withdraw on 15 March?" needs the withdrawal deadline from the calendar, then a date comparison)
 - "out_of_scope": unrelated to university life (weather, trivia, coding help, medical/legal advice...)
 Today is {today()}.
 Question: {s['question']}
@@ -106,7 +104,7 @@ The verifier said these claims were NOT supported: {s['feedback']}
 Return only the new query (keywords, no explanation)."""
         else:
             prompt = f"""Rewrite the student's question as a short keyword-rich search query for a
-university-documents index (policies, fees, calendar, course catalogue). Return only the query.
+university-documents index (policies, fees, calendar, faculty, course catalogue, research projects, code of conduct etc.). Return only the query.
 Question: {s['question']}"""
         query = ask_llm(prompt).strip().strip('"') or s["question"]
         k = min(config.MAX_K, config.TOP_K + retries)

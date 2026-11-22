@@ -66,6 +66,7 @@ def save_recs(v, recs: dict):
 # ----------------------------------------------------------------------------
 def cmd_validate():
     tests = load_tests()
+    print(len(tests))
     problems = []
     ids = [t.get("id") for t in tests]
     if len(tests) < 30:
@@ -127,16 +128,24 @@ def run_system(version: str, question: str) -> dict:
 
 
 def cmd_run(versions, limit=None, fresh=False):
+
     tests = load_tests()[:limit]
+
     for v in versions:
         recs = {} if fresh else load_recs(v)
         errors = 0
         print(f"\n=== running {VERSIONS[v]} ===")
         for t in tests:
+            
             if t["id"] in recs:
                 continue
             try:
+
                 rec = run_system(v, t["question"])
+                print('Question',t['question'])
+                print('Answer',rec['answer'])
+
+
             except Exception as e:  # noqa: BLE001
                 errors += 1
                 print(f"[{t['id']:>2}] ERROR {str(e)[:150]}")
