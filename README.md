@@ -15,7 +15,6 @@ python main.py ask "What is the per credit hour fee?" --verbose
 python main.py ask "Can I still withdraw on 15 March?" --hyde
 python main.py graph           # graph.png (add --hyde --out graph_hyde.png for V3)
 
-python draft_tests.py          # optional: drafts test items -> review -> data/tests.json
 python evaluate.py validate
 python evaluate.py all         # run V1/V2/V3 + LLM judge + table + bar chart
 python evaluate.py audit       # then fill human scores, then: python evaluate.py audit-score

@@ -16,7 +16,7 @@ CACHE_PATH = DATA_DIR / "llm_cache.sqlite"
 RESULTS_DIR = ROOT / "results"
 
 # ---- LLM (free options: groq | gemini | ollama) ------------------------------
-LLM_PROVIDER = os.getenv("LLM_PROVIDER", "groq").lower()
+LLM_PROVIDER = os.getenv("LLM_PROVIDER", "").lower()
 LLM_MODEL = os.getenv("LLM_MODEL", "")          # empty -> provider default (see llm.py)
 JUDGE_MODEL = os.getenv("JUDGE_MODEL", "")      # optional: a different model for the LLM judge
 LLM_CACHE = os.getenv("LLM_CACHE", "1") == "1"  # cache identical prompts on disk (saves free quota)

@@ -25,7 +25,7 @@ def model_name(model: Optional[str] = None) -> str:
 
 
 @lru_cache(maxsize=8)
-def get_llm(model: Optional[str] = None):
+def get_llm(model: Optional[str] = None, json_mode: bool = False):
     provider, name = config.LLM_PROVIDER, model_name(model)
     if provider == "groq":
         from langchain_groq import ChatGroq
@@ -41,7 +41,13 @@ def get_llm(model: Optional[str] = None):
         return ChatGoogleGenerativeAI(model=name, google_api_key=key, temperature=0)
     if provider == "ollama":
         from langchain_ollama import ChatOllama
-        return ChatOllama(model=name, temperature=0)
+        kwargs = {"model": name, "temperature": 0,
+                  "base_url": os.getenv("OLLAMA_BASE_URL", "http://localhost:11434"),
+                  # Ollama's default context window is small and silently truncates long prompts
+                  "num_ctx": int(os.getenv("OLLAMA_NUM_CTX", "8192"))}
+        if json_mode:
+            kwargs["format"] = "json"    # forces valid JSON output (much more reliable on small models)
+        return ChatOllama(**kwargs)
     raise ValueError(f"Unknown LLM_PROVIDER '{provider}' (use groq | gemini | ollama)")
 
 
@@ -83,7 +89,7 @@ def _cache_set(key: str, value: str):
 
 
 # ---- raw call with rate-limit handling --------------------------------------
-def _invoke(prompt: str, model: Optional[str] = None) -> str:
+def _invoke(prompt: str, model: Optional[str] = None, json_mode: bool = False) -> str:
     global _last_call
     delay = 5.0
     for attempt in range(6):
@@ -91,7 +97,7 @@ def _invoke(prompt: str, model: Optional[str] = None) -> str:
         if wait > 0:
             time.sleep(wait)
         try:
-            resp = get_llm(model).invoke(prompt)
+            resp = get_llm(model, json_mode).invoke(prompt)
             _last_call = time.time()
             return _to_text(resp.content)
         except Exception as e:  # noqa: BLE001
@@ -137,7 +143,7 @@ def ask_structured(prompt: str, schema: Type[T], model: Optional[str] = None, re
             pass
     attempt_prompt, last_err = full, None
     for _ in range(retries + 1):
-        raw = _invoke(attempt_prompt, model)
+        raw = _invoke(attempt_prompt, model, json_mode=True)
         try:
             obj = schema.model_validate(_extract_json(raw))
             _cache_set(key, raw)          # only cache outputs that validated
