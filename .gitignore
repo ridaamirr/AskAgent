@@ -3,9 +3,5 @@ __pycache__/
 *.pyc
 data/faiss_index/
 data/llm_cache.sqlite
-results/
-graph.png
 .venv-win/
 data/pdfs/
-data/faiss_index/
-data/llm_cache.sqlite
