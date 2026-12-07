@@ -1,38 +1,191 @@
 id,question,reference_answer,candidate_answer,evidence,judge_correctness,judge_faithfulness,human_correctness,human_faithfulness
-7,How many core courses are listed in the Core Courses section?,There are 11 core courses listed.,I could not find this in the provided documents.,"[1] (Faculty Handbook 2026, p.36, 2026-06-20)
-the course.  
-Shared courses are coordinated through course coordinators.  
-10. Course Completion 
-It is the responsibility of the faculty member to complete the course. 
-All courses have course outlines  available from the department. 
-Faculty members should complete the course coverage and ensure 
-all standards of course quality are met.  
-11. Examinations 
-The University conducts mid and final examinations in the semester. 
-Generally, for BS programs, two mi d-exams of one -hour each are 
-conducted, whereas, for graduate courses, one -mid of two hours is 
-conducted. In addition, a final examination of 2-3 hours is conducted 
-at the end of the semester.
+28,What is the capital of France?,Not answerable from the documents,"Sorry, I can only help with university rules, fees, the academic calendar, courses, and GPA/date calculations, so I can't help with that question.", | tool: None,5,5,5,5
+13,What is the weightage of final defense for Thesis 1?,70% of the total grade,I could not find this in the provided documents.,"[1] (MS HandBook 2026, p.57, 6/2/2026)
+the thesis/ project and that it is according to the prescr ibed 
+format. The report will be re -checked by the MSRC for 
+plagiarism and format adherence. In case, the thesis/ project 
+is plagiarized, the case will be handled as per the University 
+policy. 
+II. A public defense of the thesis/ project is arranged by the 
+MSRC after receiving positive pre -dense reports from the 
+examiners. The defense time is finalized with the consultation 
+of the examination committee. 
+III. The evaluation is only done by the examination committee 
+that includes the external examiner, internal examiner, and the 
+supervisor. This evaluation will be based on a presentation as 
+well as the thesis/ project 2 report. The weight of each 
+ 
+member’s evaluation is as follows:  
+Presentation: 
+Supervisor=15%, Internal jury=10%, External jury=10%. 
+Report: 
+Supervisor=25%, Internal jury 10%, External jury=10%.  
+IV. The results are separately submitted (see Appendix C for the  
+defense evaluation form) by the supervisor, internal examiner, 
+and external examiner. The final grade or result is compiled by 
+MSRC and approved by the HoD/HoS.
 
-[2] (Faculty Handbook 2026, p.37, 2026-06-20)
-the course.  
-Shared courses are coordinated through course coordinators.  
-10. Course Completion 
-It is the responsibility of the faculty member to complete the course. 
-All courses have course outlines  available from the department. 
-Faculty members should complete the course coverage and ensure 
-all standards of course quality are met.  
-11. Examinations 
-The University conducts mid and final examinations in the semester. 
-Generally, for BS programs, two mi d-exams of one -hour each are 
-conducted, whereas, for graduate courses, one -mid of two hours is 
-conducted. In addition, a final examination of 2-3 hours is conducted 
-at the end of the semester.
+[2] (MS HandBook 2026, p.57, 6/2/2026)
+defense evaluation form) by the supervisor, internal examiner, 
+and external examiner. The final grade or result is compiled by 
+MSRC and approved by the HoD/HoS. 
+V. Hard bound copies are submitted after the finalization of the 
+thesis/ project by the date intimated by the MSRC. Without 
+su | tool: None",1,5,1,5
+25,Can I apply for admission right now?,No,I could not find this in the provided documents.,"[1] (Admission and Academic Schedules, p.1, )
+212 Prospectus 2026
+FA S T- N U C E S
+Admission and Academic Schedules
+Admission Schedule for 2026 
+ Undergraduate Programs Graduate & Post Graduate Programs 
+Admission Application Submission May 18 (Mon) - Jun 26 (Fri) May 18 (Mon) - Jun 26 (Fri) 
+Admission Tests Jun 29 (Mon) – Jul 10 (Fri) 
+HAT-General for MS/MPhil*/  
+HAT-Subject for PhD* 
+OR 
+NU Admission Test 
+Jul 4 (Sat) / Jul 11 (Sat) 
+Merit List announcement of selected/ 
+test qualified candidates  Jul 22 (Wed) Aug 5 (Wed) 
+Interviews (Graduate Programs)  - Aug 7 (Fri) 
+Admission Test (Post Graduate 
+Programs) - Jul 25 (Sat) 
+Admission Formalities Jul 27 (Mon) - Aug 13 (Thu) Aug 7 (Fri) - Aug 13 (Thu) 
+Commencement of classes Aug 17 (Mon) Aug 17 (Mon) 
+Academic Calendar for 2026-2027
+ Fall  2026 Spring 2027 
+Registration Aug 10 to 14 (Mon to Fri) Jan 12 to 16 (Tue to Sat) 
+First Day of Classes Aug 17 (Mon) Jan 18 (Mon)
 
-[3] (MS HandBook 2026, p.13, 2026-06-02)
-expected to meet 75% attendance.  
-Gr | tool: None",1,1,,
-10,Which organization's policies does IQAE at NUCES-FAST ensure are implemented?,Higher Education Commission (HEC).,"IQAE at NUCES‑FAST ensures that the quality‑related policies, standards and guidelines issued by the Higher Education Commission (HEC) are implemented in true spirit. [1]","[1] (IQAE, p.1, )
+[2] (Admission Information, p.1, )
+time speciﬁed on the Admit Card. 
+Candidates without admit cards 
+will not be allowed to take the 
+test.
+Admission Procedure
+1. Admission Application Form must 
+be ﬁlled online at the University's 
+website: admissions.nu.edu.pk. 
+Applications are not accepted 
+through post or by hand.
+2. The online system assigns a 
+Unique Application Reference 
+Number (ARN) to each applicant, 
+which must be noted for later use.
+3. Application processing fee of Rs 
+3 , 0 0 0  i s  p aya b l e  b y  e a c h 
+applicant.
+4. If an applicant wa | tool: None",5,5,1,5
+14,What are foreign nationals reuqied to submit at the time of admission?,"A No Objection Certificate (NOC) from the Ministry of Education, Government of Pakistan.","Foreign nationals are required to submit a No Objection Certificate (NOC) from the Ministry of Education, Government of Pakistan at the time of admission. [1] [2]","[1] (Admission Information, p.1, )
+Foreign Nationals
+Admission to the university is based 
+on merit only. There are no quotas, 
+reserved seats or admission through 
+donation. Moreover, there is no age 
+limit for the applicants. Merit is 
+d e t e r m i n e d  e i t h e r  t h r o u g h  
+University's own admission test or an 
+equivalent test conducted by a 
+reputable organization.
+Admission Information 
+At the time of admission, foreign 
+nationals must submit a No 
+Objection Certiﬁcate (NOC) from the 
+Ministry of Education, Government of 
+Pakistan.
+Admission on the basis of 
+Score obtained in NTS (NAT or 
+GAT) Exam
+Those who have taken NTS-NAT 
+examination (in the previous six 
+months) can apply for admission to 
+Bachelor degree programs. Applicants 
+who have taken GAT-Subject test can 
+apply for admission in MS, MBA or PhD 
+programs.
+Admission on the basis of 
+Score obtained in SAT and 
+GRE Examinations
+T h o s e  w h o  h a v e  t a k e n  S AT 
+examination can apply for admission 
+to the Bachelor degree programs. 
+Admission through SAT examination 
+is only for those students who reside 
+abroad.
+Those who have taken the GRE 
+(general) can apply for admission to 
+MS and MBA programs.
+
+[2] (IEO, p.3, )
+Foreign Nationals
+Admission to the university is based 
+on merit only. There are no quotas, 
+reserved seats or admission through 
+donation. Moreover, there is no age 
+limit for the applicants. Merit is 
+d e t e r m i n e d  e i t h e r  t h r o u g h  
+University's own admission | tool: None",5,5,5,5
+2,Which scholarship program is an initiative of the Punjab Higher Education Commission?,Punjab Honhaar Scholarship Program,The Punjab Honhaar Scholarship Program is an initiative of the Punjab Higher Education Commission. [3],"[1] (Student Handbook 2026, p.20, 6/20/2026)
+Capital Territory. It aims to support students pursuing 
+Intermediate, Graduation, and Master's level degrees. PEEF was 
+established to address the gap in educational opportunities for 
+deserving students by providing scholarships and other financial 
+assistance. 
+Punjab Honhaar Scholarship Program 
+The Honhaar Scholarship Program, an initiative of the Punjab 
+Higher Education Commission, aims to provide financial 
+assistance to deserving and meritorious students pursuing higher 
+education at universities and colleges in Punjab, Pakistan. The 
+program seeks to ensure equal access to quality education, 
+particularly for those with limited financial resources. 
+HEC Scholarships for MS and PhD students 
+The Higher Education Commission (HEC) provides liberal 
+scholarships to students desirous of studying for MS and PhD
+
+[2] (Student Handbook 2026, p.21, 6/20/2026)
+Capital Territory. It aims to support students pursuing 
+Intermediate, Graduation, and Master's level degrees. PEEF was 
+established to address the gap in educational opportunities for 
+deserving students by providing scholarships and other financial 
+assistance. 
+Punjab Honhaar Scholarship Program 
+The Honhaar Scholarship Program, an initiative of the Punjab 
+Higher Education Commission, aims to provide financial 
+assistance to deserving and meritorious students pursuing higher 
+education at universities and colleges in Punjab, Pakistan. The 
+program seeks to ensure equal ac | tool: None",5,5,5,5
+9,Which city provides a limited transport facility to pick and drop students from selected points in the city to the campus?,Lahore,"Sorry, I can only help with university rules, fees, the academic calendar, courses, and GPA/date calculations, so I can't help with that question.", | tool: None,1,5,1,5
+17,What is the minimum GPA a student must achieve in the Zero Semester for PhD students?,3.00 out of 4.00,The minimum GPA a student must achieve in the Zero Semester for PhD students is 3.00 out of 4.00 [2].,"[1] (Microsoft Word - PhD Handbook-2026(REVISED), p.10, 10/22/2026)
+courses of level 7. The deficiency courses shall be approved by 
+the Graduate Studies Committee (GSC). 
+4.2.4. The GSC shall recommend admission to PhD if it is satisfied that 
+the student’s knowledge of primary area (level 7) has sufficiently 
+prepared him/her to undertake the course of studies of the 
+doctoral program. 
+4.3 Admission of PhD students having a CGPA < 3.0 (out of 4.0 in the 
+semester system) or < 60% (in the annual system) in the 
+MS/MPhil/Equivalent degree 
+4.3.1. Students having a minimum CGPA of 2.90 (out of 4.00 in semester 
+system) or 58% (in the annual system) are provisionally admitted 
+into PhD degree provided they successfully complete a Zero 
+Semester. 
+4.3.2. Zero Semester shall be a regular semester offered in the 
+University in which the students shall study additional courses of
+
+[2] (PhD Programs, p.1, )
+system) or < 60% (in the annual system) in the MS/MPhil/Equivalent degree:
+· Students having a minimum CGPA of 2.90 (out of 4.00 in semester 
+system) or 58% (in the annual system) are provisionally admitted 
+into PhD degree provided they successfully complete a Zero 
+Semester.
+· Zero Semester shall be a regular semester offered in the university in 
+which the students shall study additional courses of 9 CH of level 7 
+and score minimum 3.00 out of 4.00 GPA. The additional courses 
+shall be approved by the Graduate Studies Committee (GSC).
+· The GSC shall recommend admission to P | tool: None",5,5,5,5
+16,What is the square of 5,Not answerable from the documents,"Sorry, I can only help with university rules, fees, the academic calendar, courses, and GPA/date calculations, so I can't help with that question.", | tool: None,5,5,5,5
+29,What is the largest mammal?,Not answerable from the documents,"Sorry, I can only help with university rules, fees, the academic calendar, courses, and GPA/date calculations, so I can't help with that question.", | tool: None,5,5,5,5
+10,Which organization's policies does IQAE at NUCES-FAST ensure are implemented?,Higher Education Commission (HEC).,"IQAE at NUCES-FAST ensures that all the quality-related policies, standards, and guidelines issued by the Higher Education Commission (HEC) are being implemented in true spirit. [1]","[1] (IQAE, p.1, )
 201Prospectus 2026
 FA S T- N U C E S
 Ofﬁce of Institutional Quality Assessment and Effectiveness (IQAE)
@@ -68,272 +221,12 @@ feedback from the stakeholders,
 i . e . ,  s u r v e y s  r e l a t e d  t o
 
 [2] (IQAE, p.2, )
-programs being offered at FAST-NU 
-are accredited by the relevant 
-regulatory authorities and the 
-graduate programs are self-assessed 
-to monitor the implementation of 
-requisite policies. 
-Currently NUCES IQAE is a member of 
-the International Network for Quality 
-the Internal Evaluators Dr. 
-Hammad M | tool: None",5,5,,
-1,"Which instructor earned a BS (CS) from NUCES, Chiniot-Faisalabad in 2025?",Mr. Muzaffar Abbas,"Sorry, I can only help with university rules, fees, the academic calendar, courses, and GPA/date calculations, so I can't help with that question.", | tool: None,1,5,,
-3,What are the three types of AI-enabled healthcare solutions mentioned in the passage?,"Remote monitoring, disease prediction, and smart diagnostics.","Sorry, I can only help with university rules, fees, the academic calendar, courses, and GPA/date calculations, so I can't help with that question.", | tool: None,1,5,,
-5,What clothing items are prohibited for students according to the dress code?,"Shorts, sleeveless shirts, short-length shirts for females, excessive makeup, and jewelry.","Students are prohibited from wearing:  
-- shorts or sleeveless shirts [1]  
-- tight or see‑through clothing [1]  
-- clothing that has provocative or indecent scripts or images [1]  
-- clothing with photographs of celebrities or political figures, or with unethical printed words [1]  
-- clothing that appears to support a political or religious party [1]  
-- heavy makeup or expensive jewelry [1]  
-- short‑length shirts for female students [3]","[1] (Student Handbook 2026, p.12, 2026-06-20)
-Student Handbook 2026
-4
-NATIONAL UNIVERSITY OF COMPUTER AND EMERGING SCIENCES
- 
- 
-19. Late submissions in assessment are not accepted and 
-strongly discouraged.  
-20. Dress Code: 
-The students of the University are expected to dress keeping in 
-view the local cultural values. 
-a. The students are not allowed to wear shorts or 
-sleeveless shirts. The dress  should not have any 
-scripts or images, which appear to be provocative 
-or indecent. 
-b. The students should not wear tight or see-through 
-clothes.   
-c. The students are not expected to put on heavy 
-make-up or expensive jewellery. 
-d. Clothes with photographs  of any celebrity/  
-political personality/  or with unethical printed 
-words are strictly not allowed. 
-e. Clothes should not pretend to have any influence 
-towards any political or religious party.  
-21. Students must refrain from cheating, plagiarism, lying, 
-stealing, and gender harassment , in any setting of the 
-Campus. 
-Cheating encompasses the following:  
-a. The wilful giving or receiving of an unauthorized, 
-unfair, dishonest, or unscrupulous advantage in 
-academic work over other students.  
-b. The above may be accomplished by any means 
-whatsoever, including but not limited to the 
-following: fraud; duress; deception; theft; trick;
-
-[2] (Student Handbook 2026, p.13, 2026-06-20)
-Student Handbook 2026
-5
-NATIONAL UNIVERSITY OF COMPUTER AND EMERGING SCIENCES
- 
- 
-19. Late submissions in assessment are not accepted | tool: None",5,5,,
-4,Who is the Assistant Professor and Incharge (CY) at NUCES?,Dr. Aqsa Aslam,I could not find this in the provided documents.,"[1] (Book Layout_123.cdr, p.48, 2023-09-25)
-FAST-NUCES 45
-BS Final Year Project Handbook 2023
-Group Members:
-External Supervisor (if any):
-Name of Faculty Supervisor
-Name 
-Organization
-Supervisor’s Signature Dated
-
-[2] (Student Handbook 2026, p.4, 2026-06-20)
-members of the FAST-NUCES community. 
-While cherishing your good luck to have made it to one of the 
-premier seats of higher learning in the country, be mindful of the 
-enormous responsibility that you have accepted by joining  
-FAST-NUCES. Let your teachers and the alumni of the University 
-serve as your role models. Approach them  for advice, for help,
-
-[3] (Student Handbook 2026, p.5, 2026-06-20)
-members of the FAST-NUCES community. 
-While cherishing your good luck to have made it to one of the 
-premier seats of higher learning in the country, be mindful of the 
-enormous responsibility that you have accepted by joining  
-FAST-NUCES. Let your teachers and the alumni of the University 
-serve as your role models. Approach them  for advice, for help,
-
-[4] (Faculty Handbook 2026, p.28, 2026-06-20)
-students. 
-3. Faculty should remain updated in their field of expertise and 
-continuously enhance their knowledge through research and 
-professional development. 
-4. FAST-NUCES is a non-political entity. Faculty members should 
-refrain using University resources for personal political 
-activities or to influence political outcomes. | tool: None",1,1,,
-6,What happens to a current student who qualifies for admission on merit at another campus?,They are admitted as a new student.,I could not find this in the provided documents.,"[1] (Student Handbook 2026, p.24, 2026-06-20)
-provided the following conditions are satisfied. 
-• The student has been pursuing studies in the same 
-discipline he was enrolled at NUCES during the period of 
-absence from the University. 
-• The request for re- admission is made within one year of 
-the d ate of closing of admission. University will use its 
-discretion in deciding about the transfer of credits from 
-the migrated institution. 
-Change of Discipline: A student may apply for change of 
-discipline subject to completion of certain requirements as per  
-university policy.
-
-[2] (Student Handbook 2026, p.25, 2026-06-20)
-provided the following conditions are satisfied. 
-• The student has been pursuing studies in the same 
-discipline he was enrolled at NUCES during the period of 
-absence from the University. 
-• The request for re- admission is made within one year of 
-the d ate of closing of admission. University will use its 
-discretion in deciding about the transfer of credits from 
-the migrated institution. 
-Change of Discipline: A student may apply for change of 
-discipline subject to completion of certain requirements as per  
-university policy.
-
-[3] (Academic Rules and Regulations, p.4, )
-program
- A former student of the 
-University seeking readmission 
-in the graduate program can do 
-so by taking relevant admission 
-test. After qualifying for the 
-admission on merit, the student 
-is admitted as a NEW student.
-a) A former student who has 
-been on disciplinary warning  | tool: None",1,1,,
-2,Which scholarship program is an initiative of the Punjab Higher Education Commission?,Punjab Honhaar Scholarship Program,Punjab Honhaar Scholarship Program【1】,"[1] (Student Handbook 2026, p.20, 2026-06-20)
-Capital Territory. It aims to support students pursuing 
-Intermediate, Graduation, and Master's level degrees. PEEF was 
-established to address the gap in educational opportunities for 
-deserving students by providing scholarships and other financial 
-assistance. 
-Punjab Honhaar Scholarship Program 
-The Honhaar Scholarship Program, an initiative of the Punjab 
-Higher Education Commission, aims to provide financial 
-assistance to deserving and meritorious students pursuing higher 
-education at universities and colleges in Punjab, Pakistan. The 
-program seeks to ensure equal access to quality education, 
-particularly for those with limited financial resources. 
-HEC Scholarships for MS and PhD students 
-The Higher Education Commission (HEC) provides liberal 
-scholarships to students desirous of studying for MS and PhD
-
-[2] (Student Handbook 2026, p.21, 2026-06-20)
-Capital Territory. It aims to support students pursuing 
-Intermediate, Graduation, and Master's level degrees. PEEF was 
-established to address the gap in educational opportunities for 
-deserving students by providing scholarships and other financial 
-assistance. 
-Punjab Honhaar Scholarship Program 
-The Honhaar Scholarship Program, an initiative of the Punjab 
-Higher Education Commission, aims to provide financial 
-assistance to deserving and meritorious students pursuing higher 
-education at universities and colleges in Punjab, Pakistan. The 
-program seeks to ensure equal  | tool: None",5,5,,
-9,Which city provides a limited transport facility to pick and drop students from selected points in the city to the campus?,Lahore,Lahore【1】,"[1] (Transport and Hostel Facilities, p.1, )
-216 Prospectus 2026
-FA S T- N U C E S
-Transport & Hostel Facilities
-Transport Facility
-Chiniot-Faisalabad
-The campus provides a comfortable 
-safe and secure transport facility for 
-the students, faculty, and staff. The 
-University has arranged buses to 
-operate between the campus and 
-designated points in various localities 
-of Faisalabad, Chiniot, and Chenab 
-Nagar. This transport facility is 
-available on a self-ﬁnance basis. The 
-shuttle service is also operated in the 
-afternoon for day scholars.
-Islamabad
-The University provides pick and drop 
-transport services to students from 
-designated routes in Islamabad, 
-Rawalpindi and Wah.
-Karachi
-The University arranges secure and 
-safe, comfortable buses and coasters 
-to pick students from selected points 
-in different localities of Karachi. The 
-transport facility is available on a 
-subsidized self-ﬁnance basis.
-Lahore
-The University provides a limited 
-transport facility to pick and drop 
-students from selected points in the 
-city to the campus.
-Peshawar
-The University provides a safe and 
-convenient pick and drops transport 
-facility, on self-ﬁnance basis, along 
-two routes from the main Peshawar 
-city to the campus. On-campus 
-hostilities can avail pick and drop 
-to/from Daewoo/Bus terminal on 
-designated times on Friday and
-
-[2] (Transport and Hostel Facilities, p.1, )
-two routes from the main Peshawar 
-city to the campus. On-campus 
-hostilities can avail pick and drop 
-to/from | tool: None",5,5,,
-8,"Which lecturer has an MS (AI) from NUCES, Islamabad?",Mr. Shahzeb Khan,I could not find this in the provided documents.,"[1] (ISB Faculty, p.8, )
-Mr. Arslan Aslam
-Lecturer
-MS (CS), NUCES, Islamabad (2023)
-BS (CS), Air University, Islamabad (2021)
-Mr. Mehmood Ul Hassan
-Lecturer
-MS (IS), NUST, Islamabad (2020)
-Bsc (TE), UET, Taxila (2017)
-Dr. Sana Aurangzeb
-Assistant Professor
-PhD (CS), NUCES, Islamabad (2024)
-PhD Approved Supervisor
-MS (CS), CUST, Islamabad (2018)
-MCS, University of Lahore (2014)
-BS (App. Pschy.), LCWU, Lahore (2011)
-Dr. Subhan Ullah
-Associate Professor
-PhD (CS), Klagenfurt University of Genova, Italy (2019)
-MS (CS), IIU, Islamabad (2013)
-BS (CS), University of Malakand (2007)
-Ms. Naveen Khan
-Lecturer
-MS (CS), NUCES, Islamabad (2022)
-BS (CS), Comsats University, Islamabad (Wah Campus) 
-(2017)
-Ms. Sadia Saad
-Lecturer
-MS (DS), NUCES, Islamabad (2025)
-BS (CS), NUCES, Islamabad (2022)
-
-[2] (ISB Faculty, p.5, )
-Lecturer
-MS (SE), NUST, Islamabad (2016)
-BS (SE), FJWU, Rawalpindi (2013)
-Mr. Aqib Rehman
-Lecturer
-MPhil (CS), QAU, Islamabad (2018)
-BS (CS), MAJU, Islamabad (2015)
-Ms. Bushra Fatima
-Lecturer
-MS (CS), NUCES, Islamabad (2025)
-BS (CS), NUCES, Islamabad (2022)
-Ms. Maryam Shahbaz
-Lecturer
-MS (CS), NUCES, Islamabad (2023)
-BS (CS), QAU, Islamabad (2020)
-Mr. Muhammad Aamir Gulzar
-Lecturer
-MS (CS), NUCES, Islamabad (2024)
-BS (CS), PMAS-AAU, Rawalpindi (2021)
-Mr. Muhammad Almas Khan
-Lecturer
-MPhil (CS), QAU, Islamabad (2021)
-MSc (CS), University of Peshawar (2017)
-Mr. Muhammad Farrukh Bashir
-Lecturer
-MS (CS), NUCES, Islamabad (2019)
-BS (CS), Comsats University, Islamabad (Vehari Campus | tool: None",5,5,,
+202 Prospectus 2026
+FA S T- N U C E SInstitutional Quality Assessment and Effectiveness (IQAE)
+Assurance Agencies in Higher 
+Education (INQAAHE), United Nations 
+Academic Impact (UN AI) and 
+American Society for Quality (ASQ). 
+These memberships offer ample 
+opportunities to collaborate with the 
+i n t  | tool: None",5,5,5,5
