@@ -27,7 +27,9 @@ def model_name(model: Optional[str] = None) -> str:
 @lru_cache(maxsize=8)
 def get_llm(model: Optional[str] = None, json_mode: bool = False):
     provider, name = config.LLM_PROVIDER, model_name(model)
+    print(name,provider)
     if provider == "groq":
+      
         from langchain_groq import ChatGroq
         key = os.getenv("GROQ_API_KEY")
         if not key:
@@ -130,6 +132,7 @@ def _extract_json(text: str) -> dict:
 
 
 def ask_structured(prompt: str, schema: Type[T], model: Optional[str] = None, retries: int = 2) -> T:
+    
     schema_json = json.dumps(schema.model_json_schema(), indent=2)
     full = (f"You are a structured-output assistant. Return ONLY one valid JSON object that follows this "
             f"JSON schema exactly (same field names and types, no extra text, no markdown):\n{schema_json}\n\n"
@@ -137,12 +140,14 @@ def ask_structured(prompt: str, schema: Type[T], model: Optional[str] = None, re
     key = _key(full, model)
     hit = _cache_get(key)
     if hit is not None:
+        
         try:
             return schema.model_validate(_extract_json(hit))
         except (ValidationError, ValueError):
             pass
     attempt_prompt, last_err = full, None
     for _ in range(retries + 1):
+        
         raw = _invoke(attempt_prompt, model, json_mode=True)
         try:
             obj = schema.model_validate(_extract_json(raw))

@@ -171,6 +171,7 @@ class Judgement(BaseModel):
 
 
 def judge_one(t: dict, rec: dict) -> Judgement:
+    
     if rec["version"] == "v1":
         evidence = ("(closed-book answer: the system had no documents.) Judge faithfulness against the "
                     "reference answer: claims that contradict it or add unverifiable specifics are unfaithful.")
@@ -197,6 +198,7 @@ Score:
   3 = some unsupported claims; 1 = mostly unsupported or contradicts the evidence. A refusal is faithful (5).
 - declined: true if the candidate says it cannot find the information / does not know instead of answering.
 Return correctness, faithfulness, declined and a one-sentence reason."""
+
     return ask_structured(prompt, Judgement, model=config.JUDGE_MODEL or None)
 
 
@@ -206,7 +208,8 @@ def cmd_judge(versions):
         recs, n = load_recs(v), 0
         print(f"\n=== judging {VERSIONS[v]} ===")
         for i, rec in recs.items():
-            if "judge" in rec or i not in tests:
+            #if "judge" in rec or i not in tests:
+            if i not in tests:
                 continue
             try:
                 rec["judge"] = judge_one(tests[i], rec).model_dump()
