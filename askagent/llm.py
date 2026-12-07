@@ -27,7 +27,6 @@ def model_name(model: Optional[str] = None) -> str:
 @lru_cache(maxsize=8)
 def get_llm(model: Optional[str] = None, json_mode: bool = False):
     provider, name = config.LLM_PROVIDER, model_name(model)
-    print(name,provider)
     if provider == "groq":
       
         from langchain_groq import ChatGroq

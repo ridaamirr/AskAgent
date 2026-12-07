@@ -208,8 +208,8 @@ def cmd_judge(versions):
         recs, n = load_recs(v), 0
         print(f"\n=== judging {VERSIONS[v]} ===")
         for i, rec in recs.items():
-            #if "judge" in rec or i not in tests:
-            if i not in tests:
+            if "judge" in rec or i not in tests:
+            #if i not in tests:
                 continue
             try:
                 rec["judge"] = judge_one(tests[i], rec).model_dump()
