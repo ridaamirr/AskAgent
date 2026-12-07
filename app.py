@@ -29,18 +29,18 @@ def render(res: dict):
     st.markdown(res["answer"])
     c1, c2, c3 = st.columns(3)
     c1.metric("Route", res["route"])
-    c2.metric("Verified", {True: "✅ yes", False: "⚠️ no", None: "n/a"}[res["verified"]])
+    c2.metric("Verified", {True: "yes", False: "no", None: "n/a"}[res["verified"]])
     c3.metric("Retries", res["retries"])
     if res["tool"]:
-        with st.expander("🛠 Tool call", expanded=True):
+        with st.expander("Tool call", expanded=True):
             st.json(res["tool"])
     if res["sources"]:
-        with st.expander(f"📄 Sources ({len(res['sources'])})", expanded=True):
+        with st.expander(f"Sources ({len(res['sources'])})", expanded=True):
             for s in res["sources"]:
                 st.markdown(f"**[{s['n']}] {s['title']}** (p.{s['page']}, {s['date'] or 'n/d'}) · `{s['file']}`")
                 st.caption(s["snippet"] + "…")
     if show_trace and res["trace"]:
-        with st.expander("🔎 Agent trace"):
+        with st.expander("Agent trace"):
             for t in res["trace"]:
                 st.markdown(f"- **{t['agent']}**: {t['detail']}")
 
