@@ -1,4 +1,3 @@
-"""Demo UI for AskAgent.   pip install -r requirements-ui.txt   then:   streamlit run app.py"""
 import streamlit as st
 
 from askagent.service import AskAgentService

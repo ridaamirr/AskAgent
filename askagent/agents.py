@@ -87,6 +87,7 @@ def router_node(s: State) -> State:
 Today is {today()}.
 Question: {s['question']}
 Give "route" and a one-sentence "reason"."""
+    print(f"[router] prompt:\n{prompt}\n")
     d = ask_structured(prompt, RouteDecision)
     return {"route": d.route, "route_reason": d.reason, "retries": 0, "feedback": "",
             "trace": _trace(s, "router", f"{d.route}: {d.reason}")}
@@ -106,6 +107,7 @@ Return only the new query (keywords, no explanation)."""
             prompt = f"""Rewrite the student's question as a short keyword-rich search query for a
 university-documents index (policies, fees, calendar, faculty, course catalogue, research projects, code of conduct etc.). Return only the query.
 Question: {s['question']}"""
+        print(f"[retrieval] prompt:\n{prompt}\n")
         query = ask_llm(prompt).strip().strip('"') or s["question"]
         k = min(config.MAX_K, config.TOP_K + retries)
         docs, hypo = retrieve(query, k, hyde=use_hyde)
@@ -131,6 +133,7 @@ Context:
 Question: {s['question']}"""
     name, args = "error", {}
     try:
+        print(f"[tool] prompt:\n{prompt}\n")
         plan = ask_structured(prompt, ToolPlan)
         name = plan.tool
         if name == "gpa_calculator":
@@ -165,6 +168,7 @@ Tool result:
 
 Question: {s['question']}
 Answer:"""
+    print(f"[answer] prompt:\n{prompt}\n")
     ans = ask_llm(prompt)
     return {"answer": ans, "trace": _trace(s, "answer", ans[:120].replace("\n", " "))}
 
@@ -185,6 +189,8 @@ Tool result: {s.get('tool_result', '(none)')}
 
 Question: {s['question']}
 Answer: {s['answer']}"""
+    
+    print(f"[verifier] prompt:\n{prompt}\n")
     v = ask_structured(prompt, Verdict)
     feedback = ""
     if not v.supported:   # never empty, otherwise the retry counter would not advance
